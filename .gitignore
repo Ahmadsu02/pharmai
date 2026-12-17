@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 node_modules/
 israel-drugs-mcp-server/node_modules/
+
+# IDE / AI tool settings
+.idea/
+.claude/
+.vscode/
